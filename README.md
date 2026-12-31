@@ -1,13 +1,13 @@
 # Remember Chit
 *You got the print right. Now what the Chit were those settings?*
 
-[Download Remember Chit 0.7.0 beta for Apple silicon Macs](Remember-Chit-0.7.0.zip?raw=true) · [License](License.txt)
+**[Download the Mac installer (DMG)](Remember-Chit-0.7.0.dmg?raw=true)** · [ZIP alternative](Remember-Chit-0.7.0.zip?raw=true) · [License](License.txt)
 
 Keep a copy of your resin, print and advanced settings beside each CHITUBOX 2025 project. The Mac menu bar app tracks one folder and printer at a time.
 
 ## Try it with a test project
 
-1. Unzip the download. Quit any earlier ChituRecall watcher and move the old app out of Applications. Put Remember Chit.app in Applications and launch it. This beta is ad hoc signed and unnotarized. macOS may block it.
+1. Open the DMG. Quit any earlier ChituRecall watcher and move the old app out of Applications. Drag Remember Chit.app onto Applications, eject the disk image and launch it from Applications. This beta is ad hoc signed and unnotarized. macOS may block it.
 2. Choose a folder and printer. To switch later, use **Remember Chit → Change Watch Folder…**. Subfolders are excluded.
 3. In CHITUBOX click **Apply to Project**, then save a test project in that folder. Wait for **Remember Chit ✓** and check the filename in its menu.
 4. Keep both files together. For example, double-click **Test.chitubox.printsettings** to restore settings for **Test.chitubox**. Review the values and choose **Restore Settings & Open Project**.
