@@ -1,0 +1,8 @@
+Remember Chit • Software License
+Copyright © 2026 Jerry W. Jewell. All rights reserved.
+
+Jerry W. Jewell grants you a nonexclusive, nontransferable license to install and use Remember Chit free of charge for personal and commercial purposes. You may make backup copies for your own use.
+
+You may not redistribute, sublicense, rent, or resell the software, whether separately or bundled with another product or service, without prior written permission from Jerry W. Jewell. This restriction applies to the software. You may sell your prints and share your own project files and settings.
+
+The software is provided as is, without warranty to the extent permitted by law. Verify your printer and settings before slicing. Keep backups of your projects and printer configurations.
